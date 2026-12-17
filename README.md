@@ -26,14 +26,11 @@ code, I knew development was my real passion.
 
 ## 🛠️ Tech stack
 <table>
-<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro,ts,js,tailwind,bootstrap,html,
-css,jquery&theme=dark" height="40"/></td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=python,fastapi,django,php,laravel,nodejs&theme=dark" h
-eight="40"/></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro,ts,js,tailwind,bootstrap,html,css,jquery&theme=dark" height="40"/></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=python,fastapi,django,php,laravel,nodejs&theme=dark" height="40"/></td></tr>
 <tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,sqlite&theme=dark" height="40"/>
 </td></tr>
-<tr><td><b>DevOps & tools</b></td><td><img src="https://skillicons.dev/icons?i=docker,git,github,vercel,vite,postman&theme=dar
-k" height="40"/></td></tr>
+<tr><td><b>DevOps & tools</b></td><td><img src="https://skillicons.dev/icons?i=docker,git,github,vercel,vite,postman&theme=dark" height="40"/></td></tr>
 </table>
 
 
