@@ -4,13 +4,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:B026FF,50:FF2EC4,100:00EAFF&text=José%20Enrique%20Aguilar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/cjag99">
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00EAFF&center=true&vCente
-r=true&width=650&lines=FastAPI+%C2%B7+Next.js+%C2%B7+Laravel+%C2%B7+Django;Hexagonal+architecture+%26+design+patterns;From+hea
-lthcare+labs+to+clean+code" alt="Typing SVG"/>
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00EAFF&center=true&vCenter=true&width=650&lines=FastAPI+%C2%B7+Next.js+%C2%B7+Laravel+%C2%B7+Django;Hexagonal+architecture+%26+design+patterns;From+healthcare+labs+to+clean+code" alt="Typing SVG"/>
 </a>
 <br/>
-<a href="https://www.linkedin.com/in/josé-enrique-aguilar-ramos-745999166"><img src="https://img.shields.io/badge/LinkedIn-0b0
-712?style=for-the-badge&logo=linkedin&logoColor=00EAFF" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/josé-enrique-aguilar-ramos-745999166"><img src="https://img.shields.io/badge/LinkedIn-0b0712?style=for-the-badge&logo=linkedin&logoColor=00EAFF" alt="LinkedIn"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Portfolio-0b0712?style=for-the-badge&logo=astro&logoColor=FF2EC4" alt="Port
 folio"/></a>
 <img src="https://img.shields.io/badge/Open_to-Full_Stack_roles-B026FF?style=for-the-badge" alt="Open to work"/>
@@ -90,12 +87,9 @@ k" height="40"/></td></tr>
 
 ## 📊 GitHub stats
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cjag99&show_icons=true&hide_border=false&bg_color=0
-b0712&title_color=FF2EC4&icon_color=00EAFF&text_color=d9d6de&border_color=7A5AA0&rank_icon=github" alt="Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=cjag99&layout=compact&langs_count=6&bg_co
-lor=0b0712&title_color=FF2EC4&text_color=d9d6de&border_color=7A5AA0" alt="Top languages"/>
-<img src="https://streak-stats.demolab.com?user=cjag99&background=0b0712&border=7A5AA0&ring=B026FF&fire=FF2EC4&currStrkNum=00E
-AFF&sideNums=00EAFF&currStrkLabel=FF2EC4&sideLabels=d9d6de&dates=8B6AAF" alt="Streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=cjag99&show_icons=true&hide_border=false&bg_color=0b0712&title_color=FF2EC4&icon_color=00EAFF&text_color=d9d6de&border_color=7A5AA0&rank_icon=github" alt="Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=cjag99&layout=compact&langs_count=6&bg_color=0b0712&title_color=FF2EC4&text_color=d9d6de&border_color=7A5AA0" alt="Top languages"/>
+<img src="https://streak-stats.demolab.com?user=cjag99&background=0b0712&border=7A5AA0&ring=B026FF&fire=FF2EC4&currStrkNum=00EAFF&sideNums=00EAFF&currStrkLabel=FF2EC4&sideLabels=d9d6de&dates=8B6AAF" alt="Streak"/>
 </div>
 
 
