@@ -97,7 +97,4 @@ code, I knew development was my real passion.
 > learning : Spring Boot · testing · CI/CD
 > looking for: my first full stack role
 ```
----
-
-
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00EAFF,50:FF2EC4,100:B026FF" alt="Footer" width="100%"/>
